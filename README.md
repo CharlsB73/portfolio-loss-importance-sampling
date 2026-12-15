@@ -54,4 +54,4 @@ Select the Python kernel associated with the environment and run all cells in or
 
 ## Academic context
 
-This is an undergraduate course project, not a peer-reviewed publication. The original notebook and report refer to the course supplementary notes by their printed page numbers. The course materials and assignment statement are not distributed in this repository.
+This is an undergraduate course project, not a peer-reviewed publication. The original notebook and report refer to the course supplementary notes by their printed page numbers. The course materials are not distributed in this repository.
