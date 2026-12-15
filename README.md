@@ -4,7 +4,7 @@
 Individual course project — Monte Carlo Simulations, Aarhus University  
 October 2026
 
-[Read the full report (PDF)](report.pdf) · [View the original Jupyter notebook](project.ipynb)
+[Read the full report (PDF)](report.pdf) · [View the original Jupyter notebook](project.ipynb) · [View the project description (PDF)](MC_project_description.pdf)
 
 ## Overview
 
