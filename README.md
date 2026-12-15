@@ -1,7 +1,7 @@
 # Portfolio Loss and Importance Sampling
 
 **Carlos Gerardo Castillo Campos**  
-Individual course project — Monte Carlo Simulations, Aarhus University  
+Individual course project: Monte Carlo Simulations, Aarhus University
 October 2026
 
 [Read the full report (PDF)](report.pdf) · [View the original Jupyter notebook](project.ipynb) · [View the project description (PDF)](MC_project_description.pdf)
